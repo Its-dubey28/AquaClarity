@@ -1,0 +1,28 @@
+VERBOSE: True
+
+MODEL:
+  MODEL_NAME: 'Model'
+  SESSION: 'UW'
+  TARGET: 'target'
+
+# Optimization arguments.
+OPTIM:
+  BATCH_SIZE: 1
+  NUM_EPOCHS: 30
+  LR_INITIAL: 2e-4
+  LR_MIN: 1e-6
+  SEED: 3407
+  WANDB: False
+
+TRAINING:
+  VAL_AFTER_EVERY: 1
+  RESUME: True
+  PS_W: 128
+  PS_H: 128
+  SAVE_DIR: '/content/drive/MyDrive/Aquaclarity/checkpoints/'
+  VAL_DIR: 'dataset/UW/test'
+
+TESTING:
+  TARGET: 'target'
+  WEIGHT: '/content/drive/MyDrive/Aquaclarity/checkpoints/UW_epoch_XX.pth'
+  SAVE_IMAGES: True
